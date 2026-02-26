@@ -28,8 +28,3 @@ curl "<BASE_URL>/api/utility/time" -H "X-Api-Key: my-resume-demo-key"
 - `Program.cs`
 - `Middleware/ApiKeyMiddleware.cs`
 - `Controllers/UtilityController.cs`
-
-## Interview Talking Points
-- Why rate limiting should happen before expensive request work.
-- Difference between auth failures (`401`) and throttling (`429`).
-- How to migrate from static API key to key store or gateway-managed policy.
