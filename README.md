@@ -16,7 +16,7 @@ ASP.NET Core API sample combining request throttling and API-key protection.
 
 ## Run
 ```bash
-dotnet run --project src/RateLimiting-And-ApiKey/RateLimiting.ApiKey.csproj
+dotnet run --project RateLimiting.ApiKey.csproj
 ```
 
 ## Sample Request
